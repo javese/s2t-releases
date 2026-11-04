@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.3.32",
-  "releaseNotes": "新增下载历史；修复视频号媒体因 CDN 长度不一致而卡住的问题；修复下载完成后通知栏仍显示正在下载。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.32/app-debug.apk",
-  "sha256": "43098b79038f305d040cd2ffcce6cd54ba24d49c583d3c9d5a6578ff9658f4cb"
+  "versionCode": 51,
+  "versionName": "0.3.44",
+  "releaseNotes": "内置 YouTube EJS 组件，避免运行时访问 GitHub；移除重复的整轮在线更新重试；修复 YouTube EJS 验证阶段被 45 秒看门狗误杀导致下载失败的问题。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.44/app-debug.apk",
+  "sha256": "6ce42bf411d2dc18a54d0b4bf5cf056825b4ac7f86c069eed7f9851dcd969ee3"
 }
