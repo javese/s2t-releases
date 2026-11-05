@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.3.44",
-  "releaseNotes": "内置 YouTube EJS 组件，避免运行时访问 GitHub；移除重复的整轮在线更新重试；修复 YouTube EJS 验证阶段被 45 秒看门狗误杀导致下载失败的问题。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.44/app-debug.apk",
-  "sha256": "6ce42bf411d2dc18a54d0b4bf5cf056825b4ac7f86c069eed7f9851dcd969ee3"
+  "versionCode": 52,
+  "versionName": "0.3.45",
+  "releaseNotes": "YouTube 下载明确排除 Premium 格式，改为选择当前账号实际可访问的最高非会员画质；增加登录态普通网页客户端作为回退。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.45/app-debug.apk",
+  "sha256": "86fec1336c9c554e51d9a3e94212a98c0ab633c25a162cd2dad0c4e12ab46a8e"
 }
