@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.3.45",
-  "releaseNotes": "YouTube 下载明确排除 Premium 格式，改为选择当前账号实际可访问的最高非会员画质；增加登录态普通网页客户端作为回退。",
-  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.45/app-debug.apk",
-  "sha256": "86fec1336c9c554e51d9a3e94212a98c0ab633c25a162cd2dad0c4e12ab46a8e"
+  "versionCode": 59,
+  "versionName": "0.3.52",
+  "releaseNotes": "新增下载音视频时按播放时间或剩余时间保留指定片段；下载历史支持复制原链接；新增手机内部音频录制并自动去除首尾静音、保存 MP3；转录结果支持点击文字定位播放原音频；修复 Paraformer 30 秒长块提前截断导致部分语音漏转的问题。",
+  "apkUrl": "https://gh-proxy.org/https://github.com/javese/s2t-releases/releases/download/v0.3.52/app-debug.apk",
+  "sha256": "a84497de20aebadb2cd46883283c73711fd274651b5566f4a591d707762faede"
 }
